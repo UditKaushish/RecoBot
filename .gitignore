@@ -1,0 +1,15 @@
+# local environment
+.venv/
+.ipynb_checkpoints/
+
+# datasets fetched by download_data.py (third-party, not committed)
+movies.csv
+ratings.csv
+data.csv
+data_by_genres.csv
+data_by_year.csv
+data.xlsx
+
+# files written when the notebook runs
+Test.csv
+executed.ipynb
